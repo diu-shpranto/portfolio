@@ -214,7 +214,7 @@ export default function Projects() {
   const headingRef = useScrollReveal<HTMLDivElement>();
 
   return (
-    <section id="projects" className="relative py-24 lg:py-32">
+    <section id="projects" className="relative py-16 lg:py-20">
       {/* 🔥 BACKGROUND FIX */}
       <div
         className="absolute inset-0 pointer-events-none"
@@ -225,7 +225,7 @@ export default function Projects() {
       />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
-        <div ref={headingRef} className="reveal text-center mb-16">
+        <div ref={headingRef} className="reveal text-center mb-10">
           <span className="section-tag">03 — Portfolio</span>
           <h2 className="section-title mt-2">
             Featured <span className="gradient-text">Projects</span>

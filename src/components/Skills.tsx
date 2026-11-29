@@ -58,7 +58,7 @@ export default function Skills() {
   const headingRef = useScrollReveal<HTMLDivElement>();
 
   return (
-    <section id="skills" className="relative py-24 lg:py-32">
+    <section id="skills" className="relative py-16 lg:py-20">
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
@@ -68,7 +68,7 @@ export default function Skills() {
       />
 
       <div className="max-w-6xl mx-auto px-6 relative">
-        <div ref={headingRef} className="reveal text-center mb-16">
+        <div ref={headingRef} className="reveal text-center mb-10">
           <span className="section-tag">02 — Expertise</span>
           <h2 className="section-title mt-2">
             My <span className="gradient-text">Skills</span>

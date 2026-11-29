@@ -40,8 +40,8 @@ export default function Stats() {
   const headingRef = useScrollReveal<HTMLDivElement>();
 
   return (
-    <section className="relative py-20">
-      <div className="neon-divider mx-6 mb-20" />
+    <section className="relative py-12">
+      <div className="neon-divider mx-6 mb-12" />
 
       <div className="max-w-6xl mx-auto px-6">
         <div ref={headingRef} className="reveal text-center mb-12">
@@ -58,7 +58,7 @@ export default function Stats() {
         </div>
       </div>
 
-      <div className="neon-divider mx-6 mt-20" />
+      <div className="neon-divider mx-6 mt-12" />
     </section>
   );
 }

@@ -2,14 +2,14 @@ import { useState, useEffect } from 'react';
 import LiveClock from './LiveClock';
 
 const TERMINAL_LINES = [
-  { delay: 400,  type: 'prompt',  content: 'whoami' },
-  { delay: 900,  type: 'output',  content: 'Md Sadek Hossain Pranto' },
-  { delay: 1300, type: 'prompt',  content: 'cat skills.txt' },
-  { delay: 1800, type: 'green',   content: '✓ React.js  ✓ JavaScript ES6+  ✓ Tailwind CSS' },
-  { delay: 2200, type: 'prompt',  content: 'echo $STATUS' },
-  { delay: 2700, type: 'yellow',  content: 'Available for freelance & full-time opportunities' },
-  { delay: 3100, type: 'prompt',  content: 'git log --oneline -1' },
-  { delay: 3600, type: 'output',  content: 'a3f91bc — Currently exploring full-stack with Next.js' },
+  { delay: 0,    type: 'prompt',  content: 'whoami' },
+  { delay: 150,  type: 'output',  content: 'Md Sadek Hossain Pranto' },
+  { delay: 300,  type: 'prompt',  content: 'cat skills.txt' },
+  { delay: 450,  type: 'green',   content: '✓ React.js  ✓ JavaScript ES6+  ✓ Tailwind CSS' },
+  { delay: 600,  type: 'prompt',  content: 'echo $STATUS' },
+  { delay: 750,  type: 'yellow',  content: 'Available for freelance & full-time opportunities' },
+  { delay: 900,  type: 'prompt',  content: 'git log --oneline -1' },
+  { delay: 1050, type: 'output',  content: 'a3f91bc — Currently exploring full-stack with Next.js' },
 ];
 
 type LineType = 'prompt' | 'output' | 'green' | 'yellow';
@@ -38,7 +38,7 @@ function TerminalLine({ line, index }: { line: TermLine; index: number }) {
   };
 
   return (
-    <div className="terminal-line text-sm">
+    <div className="terminal-line text-xs sm:text-sm break-words">
       {line.type === 'prompt' ? (
         <span>
           <span className="terminal-prompt">pranto@portfolio</span>
@@ -56,7 +56,7 @@ export default function Hero() {
   const [showCursor, setShowCursor] = useState(false);
 
   useEffect(() => {
-    const t = setTimeout(() => setShowCursor(true), 4200);
+    const t = setTimeout(() => setShowCursor(true), 1400);
     return () => clearTimeout(t);
   }, []);
 
@@ -68,10 +68,10 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center"
+      className="relative flex items-center"
       style={{ paddingTop: '80px' }}
     >
-      <div className="max-w-6xl mx-auto px-6 w-full py-20">
+      <div className="max-w-6xl mx-auto px-6 w-full py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div className="space-y-6">
             <div className="flex items-center gap-4 flex-wrap">
@@ -202,7 +202,7 @@ export default function Hero() {
                 <TerminalLine key={i} line={line as TermLine} index={i} />
               ))}
               {showCursor && (
-                <div className="terminal-line text-sm">
+                <div className="terminal-line text-xs sm:text-sm break-words">
                   <span className="terminal-prompt">pranto@portfolio</span>
                   <span style={{ color: 'var(--text-secondary)' }}>:~$ </span>
                   <span className="cursor-blink" />

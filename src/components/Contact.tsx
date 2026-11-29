@@ -65,7 +65,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative py-24 lg:py-32">
+    <section id="contact" className="relative py-16 lg:py-20">
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
@@ -75,7 +75,7 @@ export default function Contact() {
       />
 
       <div className="max-w-6xl mx-auto px-6 relative">
-        <div ref={headingRef} className="reveal text-center mb-16">
+        <div ref={headingRef} className="reveal text-center mb-10">
           <span className="section-tag">04 — Get in Touch</span>
           <h2 className="section-title mt-2">
             Let's <span className="gradient-text">Connect</span>
@@ -86,9 +86,9 @@ export default function Contact() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-5 gap-10 items-start">
-          <div ref={leftRef} className="reveal-left lg:col-span-2 space-y-5">
-            <div className="glass-card p-6">
+        <div className="grid lg:grid-cols-5 gap-10 items-stretch">
+          <div ref={leftRef} className="reveal-left lg:col-span-2 space-y-5 flex flex-col">
+            <div className="glass-card p-6 flex-1">
               <h3
                 className="text-base font-bold mb-4"
                 style={{ fontFamily: 'var(--font-display)', color: 'var(--text-primary)' }}
