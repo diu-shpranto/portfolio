@@ -4,6 +4,12 @@ export default function CustomCursor() {
   const outerRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
   const [hovered, setHovered] = useState(false);
+  // Touch devices have no mouse to follow — don't render the rings at all.
+  const [isTouch] = useState(
+    () =>
+      typeof window !== 'undefined' &&
+      window.matchMedia('(hover: none), (pointer: coarse)').matches
+  );
 
   useEffect(() => {
     let outerX = 0, outerY = 0;
@@ -55,6 +61,8 @@ export default function CustomCursor() {
       });
     };
   }, []);
+
+  if (isTouch) return null;
 
   return (
     <>
