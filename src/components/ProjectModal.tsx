@@ -28,34 +28,32 @@ export default function ProjectModal({ project, onClose }: { project: Project; o
       aria-modal="true"
       aria-label={`${project.title} details`}
     >
-      {/* The outer card does NOT scroll: the X button is positioned against it,
-          so it stays pinned at the top-right at every scroll position. The
-          content scrolls inside the inner wrapper instead. */}
+      {/* The outer card does NOT scroll: the header row (with the X button)
+          sits above the scrollable content, so the button stays pinned at the
+          top-right at every scroll position and never overlaps the photo. */}
       <div
         className="glass-card w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden"
         style={{ position: 'relative' }}
         onClick={(e) => e.stopPropagation()}
       >
-        <button
-          onClick={onClose}
-          aria-label="Close details"
-          className="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0"
-          style={{
-            border: '1px solid rgba(255,255,255,0.35)',
-            color: '#ffffff',
-            background: '#0a0a1e',
-            boxShadow: '0 2px 12px rgba(0,0,0,0.5)',
-            fontSize: '18px',
-            position: 'absolute',
-            top: '16px',
-            right: '16px',
-            zIndex: 20,
-          }}
-        >
-          <i className="fas fa-times" />
-        </button>
+        <div className="flex justify-end px-6 pt-4 pb-3 flex-shrink-0">
+          <button
+            onClick={onClose}
+            aria-label="Close details"
+            className="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0"
+            style={{
+              border: '1px solid rgba(255,255,255,0.35)',
+              color: '#ffffff',
+              background: '#0a0a1e',
+              boxShadow: '0 2px 12px rgba(0,0,0,0.5)',
+              fontSize: '18px',
+            }}
+          >
+            <i className="fas fa-times" />
+          </button>
+        </div>
 
-        <div className="overflow-y-auto p-6 space-y-5 flex-1 min-h-0">
+        <div className="overflow-y-auto px-6 pb-6 space-y-5 flex-1 min-h-0">
         <img
           src={project.image}
           alt={`${project.title} preview`}
