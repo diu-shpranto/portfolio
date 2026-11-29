@@ -125,7 +125,7 @@ export default function About() {
                     {item.label}
                   </p>
                   <p
-                    className="text-sm font-medium truncate"
+                    className="text-sm font-medium break-words leading-snug"
                     style={{ color: 'var(--text-primary)' }}
                   >
                     {item.value}
