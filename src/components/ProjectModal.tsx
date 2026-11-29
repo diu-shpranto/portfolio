@@ -28,28 +28,34 @@ export default function ProjectModal({ project, onClose }: { project: Project; o
       aria-modal="true"
       aria-label={`${project.title} details`}
     >
+      {/* The outer card does NOT scroll: the X button is positioned against it,
+          so it stays pinned at the top-right at every scroll position. The
+          content scrolls inside the inner wrapper instead. */}
       <div
-        className="glass-card w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 space-y-5"
+        className="glass-card w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden"
         style={{ position: 'relative' }}
         onClick={(e) => e.stopPropagation()}
       >
         <button
           onClick={onClose}
           aria-label="Close details"
-          className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0"
+          className="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0"
           style={{
-            border: '1px solid rgba(255,255,255,0.15)',
-            color: 'var(--text-secondary)',
-            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(255,255,255,0.35)',
+            color: '#ffffff',
+            background: '#0a0a1e',
+            boxShadow: '0 2px 12px rgba(0,0,0,0.5)',
+            fontSize: '18px',
             position: 'absolute',
             top: '16px',
             right: '16px',
-            zIndex: 10,
+            zIndex: 20,
           }}
         >
           <i className="fas fa-times" />
         </button>
 
+        <div className="overflow-y-auto p-6 space-y-5 flex-1 min-h-0">
         <img
           src={project.image}
           alt={`${project.title} preview`}
@@ -105,6 +111,7 @@ export default function ProjectModal({ project, onClose }: { project: Project; o
               <i className="fab fa-github" /> Source Code
             </a>
           )}
+        </div>
         </div>
       </div>
     </div>,
