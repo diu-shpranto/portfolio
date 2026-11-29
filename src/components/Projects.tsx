@@ -311,7 +311,7 @@ export default function Projects() {
         }}
       />
 
-      <div className="max-w-6xl mx-auto px-6 relative z-10">
+      <div className="max-w-6xl xl:max-w-7xl 2xl:max-w-[1440px] mx-auto px-6 relative z-10">
         <div ref={headingRef} className="reveal text-center mb-10">
           <span className="section-tag">03 — Portfolio</span>
           <h2 className="section-title mt-2">

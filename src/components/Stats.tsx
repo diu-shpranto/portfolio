@@ -43,7 +43,7 @@ export default function Stats() {
     <section className="relative py-12">
       <div className="neon-divider mx-6 mb-12" />
 
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-6xl xl:max-w-7xl 2xl:max-w-[1440px] mx-auto px-6">
         <div ref={headingRef} className="reveal text-center mb-12">
           <span className="section-tag">By the Numbers</span>
           <h2 className="section-title mt-2">

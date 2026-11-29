@@ -5,7 +5,7 @@ export default function Footer() {
 
   return (
     <footer className="relative py-10" style={{ borderTop: '1px solid rgba(0,245,255,0.08)' }}>
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="max-w-6xl xl:max-w-7xl 2xl:max-w-[1440px] mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <span

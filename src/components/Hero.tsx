@@ -68,11 +68,11 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative flex items-center"
+      className="relative flex min-h-screen items-center"
       style={{ paddingTop: '80px' }}
     >
-      <div className="max-w-6xl mx-auto px-6 w-full py-16 lg:py-24">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div className="max-w-6xl xl:max-w-7xl 2xl:max-w-[1440px] mx-auto px-6 w-full py-16 lg:py-24">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 2xl:gap-20 items-center">
           <div className="space-y-6">
             <div className="flex items-center gap-4 flex-wrap">
               <div className="status-badge">
@@ -91,7 +91,7 @@ export default function Hero() {
               </p>
 
               <h1
-                className="glitch text-5xl md:text-6xl lg:text-7xl font-black leading-none mb-2"
+                className="glitch text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-black leading-none mb-2"
                 data-text="PRANTO"
                 style={{ fontFamily: 'var(--font-display)', letterSpacing: '-0.02em' }}
               >
@@ -117,7 +117,7 @@ export default function Hero() {
               </h2>
             </div>
 
-            <p className="text-base leading-relaxed max-w-lg" style={{ color: 'var(--text-secondary)' }}>
+            <p className="text-base leading-relaxed max-w-lg 2xl:max-w-xl" style={{ color: 'var(--text-secondary)' }}>
               I'm a passionate front-end developer and CSE student who builds{' '}
               <span style={{ color: 'var(--cyan)' }}>responsive, high-performance</span> websites.
               Currently exploring the React ecosystem and full-stack development from{' '}

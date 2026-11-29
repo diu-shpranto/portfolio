@@ -398,7 +398,7 @@ a, button, input, textarea, [role="button"] {
 
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 700;
   line-height: 1.2;
   color: var(--text-primary);

@@ -74,7 +74,7 @@ export default function Contact() {
         }}
       />
 
-      <div className="max-w-6xl mx-auto px-6 relative">
+      <div className="max-w-6xl xl:max-w-7xl 2xl:max-w-[1440px] mx-auto px-6 relative">
         <div ref={headingRef} className="reveal text-center mb-10">
           <span className="section-tag">04 — Get in Touch</span>
           <h2 className="section-title mt-2">
