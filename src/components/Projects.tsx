@@ -54,6 +54,31 @@ const PROJECTS = [
       code: 'https://github.com/diu-shpranto/copy-submanager',
     },
   },
+  {
+    number: '05',
+    title: 'XolveKart',
+    description:
+      'XolveKart — Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready — showcasing XolveManager and Bhromondotcom.',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'Corporate Website'],
+    icon: 'fas fa-rocket',
+    accent: '#a855f7',
+    links: {
+      demo: 'https://xolvekart.netlify.app/',
+    },
+  },
+  {
+    number: '06',
+    title: 'XolveManager',
+    description:
+      'XolveManager is a customer & subscription management workspace — manage customer records, services, subscriptions, sales, invoices and payments in one place, with partial payments, advance credit, ledger and business reports.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    icon: 'fas fa-users',
+    accent: '#6366f1',
+    links: {
+      demo: 'https://xolvemanager.vercel.app/',
+      code: 'https://github.com/diu-shpranto/xolvemanager',
+    },
+  },
 ];
 
 interface Project {
@@ -63,7 +88,7 @@ interface Project {
   tags: string[];
   icon: string;
   accent: string;
-  links: { demo: string; code: string };
+  links: { demo: string; code?: string };
 }
 
 function ProjectCard({ project, delay }: { project: Project; delay: number }) {
@@ -139,24 +164,26 @@ function ProjectCard({ project, delay }: { project: Project; delay: number }) {
             <i className="fas fa-external-link-alt" />
           </a>
 
-          {/* 🔥 GITHUB BUTTON */}
-          <a
-            href={project.links.code}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-8 h-8 rounded-lg flex items-center justify-center text-xs transition-all duration-200"
-            style={{
-              border: '1px solid rgba(255,255,255,0.1)',
-              color: 'var(--text-secondary)',
-              background: 'rgba(255,255,255,0.03)',
-              position: 'relative',
-              zIndex: 20,
-              pointerEvents: 'auto',
-            }}
-            title="Source Code"
-          >
-            <i className="fab fa-github" />
-          </a>
+          {/* 🔥 GITHUB BUTTON — only when a public code link exists */}
+          {project.links.code && (
+            <a
+              href={project.links.code}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-8 h-8 rounded-lg flex items-center justify-center text-xs transition-all duration-200"
+              style={{
+                border: '1px solid rgba(255,255,255,0.1)',
+                color: 'var(--text-secondary)',
+                background: 'rgba(255,255,255,0.03)',
+                position: 'relative',
+                zIndex: 20,
+                pointerEvents: 'auto',
+              }}
+              title="Source Code"
+            >
+              <i className="fab fa-github" />
+            </a>
+          )}
         </div>
       </div>
 

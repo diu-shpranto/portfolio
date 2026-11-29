@@ -64,7 +64,7 @@ export default function About() {
             </p>
 
             <div className="flex flex-wrap gap-2 pt-2">
-              {['React.js', 'TypeScript', 'Tailwind CSS', 'Next.js', 'Git', 'Figma'].map((t) => (
+              {['React.js', 'TypeScript', 'Tailwind CSS', 'Next.js', 'Git', 'Figma', 'Supabase'].map((t) => (
                 <span key={t} className="tech-tag">{t}</span>
               ))}
             </div>

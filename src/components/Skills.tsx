@@ -8,6 +8,8 @@ const SKILLS = [
   { name: 'Git & GitHub',      pct: 85, color: '#00f5ff', icon: 'fab fa-github' },
   { name: 'UI/UX Design',      pct: 80, color: '#b000ff', icon: 'fas fa-pen-ruler' },
   { name: 'Next.js / Vite',    pct: 75, color: '#00ffcc', icon: 'fas fa-bolt' },
+  { name: 'TypeScript',        pct: 85, color: '#3178c6', icon: 'fas fa-code' },
+  { name: 'Supabase',          pct: 80, color: '#3ecf8e', icon: 'fas fa-database' },
 ];
 
 interface BarProps {
