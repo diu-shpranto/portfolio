@@ -20,7 +20,7 @@ const PROJECTS = [
     tags: ['React', 'Tailwind CSS', 'Payment Gateway', 'LocalStorage'],
     icon: 'fas fa-shopping-cart',
     accent: '#00f5ff',
-    image: '/projects/shopique-prime-store.png',
+    image: '/projects/shopique-prime-store.webp',
     links: {
       demo: 'https://shopiqueprimestore.netlify.app/',
       code: 'https://github.com/diu-shpranto/shopiqueprimestore_v1',
@@ -43,7 +43,7 @@ const PROJECTS = [
     tags: ['Chart.js', 'JavaScript', 'CSS3', 'Landing Page'],
     icon: 'fas fa-chart-line',
     accent: '#b000ff',
-    image: '/projects/xolve-international-school.png',
+    image: '/projects/xolve-international-school.webp',
     links: {
       demo: 'https://diu-shpranto.github.io/xolve-international-school/',
       code: 'https://github.com/diu-shpranto/xolve-international-school',
@@ -66,7 +66,7 @@ const PROJECTS = [
     tags: ['GSAP', 'HTML5', 'CSS3', 'JavaScript'],
     icon: 'fas fa-paint-brush',
     accent: '#00ffcc',
-    image: '/projects/bhromondotcom.png',
+    image: '/projects/bhromondotcom.webp',
     links: {
       demo: 'https://bhromondotcom.vercel.app/',
       code: 'https://github.com/diu-shpranto/bhromondotcom-public',
@@ -88,7 +88,7 @@ const PROJECTS = [
     tags: ['React', 'DnD', 'LocalStorage', 'TypeScript'],
     icon: 'fas fa-tasks',
     accent: '#f7df1e',
-    image: '/projects/sub-manager.png',
+    image: '/projects/sub-manager.webp',
     links: {
       demo: 'https://submanager-xi.vercel.app/',
       code: 'https://github.com/diu-shpranto/copy-submanager',
@@ -110,7 +110,7 @@ const PROJECTS = [
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Corporate Website'],
     icon: 'fas fa-rocket',
     accent: '#a855f7',
-    image: '/projects/xolvekart.png',
+    image: '/projects/xolvekart.webp',
     links: {
       demo: 'https://xolvekart.netlify.app/',
     },
@@ -132,7 +132,7 @@ const PROJECTS = [
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase'],
     icon: 'fas fa-users',
     accent: '#6366f1',
-    image: '/projects/xolvemanager.png',
+    image: '/projects/xolvemanager.webp',
     links: {
       demo: 'https://xolvemanager.vercel.app/',
       code: 'https://github.com/diu-shpranto/xolvemanager',
