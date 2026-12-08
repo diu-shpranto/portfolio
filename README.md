@@ -31,12 +31,12 @@ Personal developer portfolio of Md Sadek Hossain Pranto — Front-end Developer 
 
 | # | Project | Description | Demo | Code |
 |---|---|---|---|---|
-| 01 | XolveManager (featured) | Customer & subscription management workspace — manage customer records, services, subscriptions, sales, invoices and payments in one place, with partial payments, advance credit, ledger and business reports. | [Live](https://xolvemanager.vercel.app/) | [GitHub](https://github.com/diu-shpranto/xolvemanager) |
-| 02 | XolveKart | Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready. | [Live](https://xolvekart.netlify.app/) | — |
-| 03 | ShopiQue Prime Store | Digital subscription marketplace — browse, search, and purchase premium services like Netflix, YouTube Premium, Spotify, and AI tools, with instant ordering via WhatsApp. | [Live](https://shopiqueprimestore.netlify.app/) | [GitHub](https://github.com/diu-shpranto/shopiqueprimestore_v1) |
-| 04 | Bhromondotcom | Tour packages, destinations and travel companies in Bangladesh — Trip Finder by destination, date and budget across 22+ tour packages from 8 verified companies. | [Live](https://bhromondotcom.vercel.app/) | [GitHub](https://github.com/diu-shpranto/bhromondotcom-public) |
-| 05 | Xolve International School | School website — standard curriculum by age group (Kinder 3–6, Elementary, Middle 10–16) and a stories section. | [Live](https://diu-shpranto.github.io/xolve-international-school/) | [GitHub](https://github.com/diu-shpranto/xolve-international-school) |
-| 06 | OrderLinkBD | SaaS platform for Facebook and social-commerce sellers — build product landing pages without coding; customer orders land automatically in the seller's Google Sheet. Live since 8 Dec 2026. | [Live](https://www.orderlinkbd.xyz/) | — (private repo) |
+| 01 | OrderLinkBD (featured) | SaaS platform for Facebook and social-commerce sellers — build product landing pages without coding; customer orders land automatically in the seller's Google Sheet. Live since 8 Dec 2026. | [Live](https://www.orderlinkbd.xyz/) | — (private repo) |
+| 02 | XolveManager (featured) | Customer & subscription management workspace — manage customer records, services, subscriptions, sales, invoices and payments in one place, with partial payments, advance credit, ledger and business reports. | [Live](https://xolvemanager.vercel.app/) | [GitHub](https://github.com/diu-shpranto/xolvemanager) |
+| 03 | XolveKart | Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready. | [Live](https://xolvekart.netlify.app/) | — |
+| 04 | ShopiQue Prime Store | Digital subscription marketplace — browse, search, and purchase premium services like Netflix, YouTube Premium, Spotify, and AI tools, with instant ordering via WhatsApp. | [Live](https://shopiqueprimestore.netlify.app/) | [GitHub](https://github.com/diu-shpranto/shopiqueprimestore_v1) |
+| 05 | Bhromondotcom | Tour packages, destinations and travel companies in Bangladesh — Trip Finder by destination, date and budget across 22+ tour packages from 8 verified companies. | [Live](https://bhromondotcom.vercel.app/) | [GitHub](https://github.com/diu-shpranto/bhromondotcom-public) |
+| 06 | Xolve International School | School website — standard curriculum by age group (Kinder 3–6, Elementary, Middle 10–16) and a stories section. | [Live](https://diu-shpranto.github.io/xolve-international-school/) | [GitHub](https://github.com/diu-shpranto/xolve-international-school) |
 
 Project filters: All, React, Next.js, TypeScript, JavaScript.
 
