@@ -15,6 +15,30 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     number: '01',
+    title: 'OrderlinkBD',
+    description:
+      'OrderlinkBD is a SaaS for Facebook sellers — build product landing pages without coding, and customer orders land automatically in your Google Sheet.',
+    details:
+      'OrderlinkBD is a SaaS for Facebook and social-commerce sellers in Bangladesh. Sellers build product landing pages without coding, and customer orders land automatically in the seller\u2019s Google Sheet — a separate sheet for each day. It includes an order tracking page, courier booking (Steadfast, Pathao and RedX) and subscription plans.',
+    features: [
+      'No-code landing-page builder',
+      '8 templates',
+      'Orders auto-sync to Google Sheet — a fresh sheet each day',
+      'Order tracking page',
+      'Courier booking: Steadfast, Pathao & RedX',
+      'Subscription plans',
+    ],
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    icon: 'fas fa-link',
+    accent: '#ef4444',
+    image: '/projects/orderlinkbd.webp',
+    links: {
+      demo: 'https://www.orderlinkbd.xyz/',
+    },
+    size: 'featured',
+  },
+  {
+    number: '02',
     title: 'XolveManager',
     description:
       'XolveManager is a customer & subscription management workspace — manage customer records, services, subscriptions, sales, invoices and payments in one place, with partial payments, advance credit, ledger and business reports.',
@@ -38,16 +62,16 @@ export const PROJECTS: Project[] = [
     size: 'featured',
   },
   {
-    number: '02',
+    number: '03',
     title: 'XolveKart',
     description:
-      'XolveKart — Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready — showcasing XolveManager and Bhromondotcom.',
+      'XolveKart — Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready — showcasing XolveManager, Bhromondotcom and OrderlinkBD.',
     details:
-      'XolveKart — Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready — showcasing XolveManager and Bhromondotcom. The site explains the holding-company structure, its four business areas and its operating values, and lists XolveManager and bhromondotcom as the two active products.',
+      'XolveKart — Ideas to Innovation. A technology holding company and mother brand building software, digital solutions and tools in one ecosystem — Bangladesh first, world-ready — showcasing XolveManager, Bhromondotcom and OrderlinkBD. The site explains the holding-company structure, its four business areas and its operating values, and lists XolveManager, bhromondotcom and OrderlinkBD as the three active products.',
     features: [
       'Holding company and mother brand under one name',
       'Four business areas: Software, Web & Digital Solutions, Tools & Extensions, Innovation & Research',
-      'Two active products: XolveManager and bhromondotcom',
+      'Three active products: XolveManager, Bhromondotcom and OrderlinkBD',
       'Stated values: build what is real, say the limits plainly, keep it simple',
     ],
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Corporate Website'],
@@ -60,7 +84,7 @@ export const PROJECTS: Project[] = [
     size: 'small',
   },
   {
-    number: '03',
+    number: '04',
     title: 'ShopiQue Prime Store',
     description:
       'ShopiQue Prime Store is a modern digital subscription marketplace where users can easily browse, search, and purchase premium services like Netflix, YouTube Premium, Spotify, and AI tools at affordable prices with instant ordering via WhatsApp..',
@@ -84,7 +108,7 @@ export const PROJECTS: Project[] = [
     size: 'wide',
   },
   {
-    number: '04',
+    number: '05',
     title: 'Bhromondotcom',
     description:
       'Start your dream journey with us—easily explore top tour packages, popular destinations, and trusted travel companies in one place..',
@@ -108,7 +132,7 @@ export const PROJECTS: Project[] = [
     size: 'wide',
   },
   {
-    number: '05',
+    number: '06',
     title: 'Xolve International School',
     description:
       'Xolve International School is dedicated to empowering young minds through creativity, confidence, and innovation—helping students grow into future-ready global citizens..',

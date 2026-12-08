@@ -216,7 +216,7 @@ export default function Bento() {
   const [filter, setFilter] = useState('All');
   const [selected, setSelected] = useState<Project | null>(null);
 
-  const featured = PROJECTS.find((p) => p.size === 'featured')!;
+  const featureds = PROJECTS.filter((p) => p.size === 'featured');
   const gridProjects = PROJECTS.filter((p) => p.size !== 'featured');
 
   const matches = (p: Project) => filter === 'All' || p.tags.includes(filter);
@@ -278,29 +278,30 @@ export default function Bento() {
           </div>
         </section>
 
-        {/* FEATURED — XolveManager */}
-        {matches(featured) && (
+        {/* FEATURED — OrderlinkBD, XolveManager */}
+        {featureds.filter(matches).map((f) => (
           <article
+            key={f.number}
             className="tile featured-tile row2"
-            onClick={() => setSelected(featured)}
+            onClick={() => setSelected(f)}
             role="button"
             tabIndex={0}
-            aria-label={`${featured.title} — view details`}
+            aria-label={`${f.title} — view details`}
             onKeyDown={(e) => {
               if (e.key === 'Enter' || e.key === ' ') {
                 e.preventDefault();
-                setSelected(featured);
+                setSelected(f);
               }
             }}
           >
-            <img src={featured.image} alt={`${featured.title} preview`} />
+            <img src={f.image} alt={`${f.title} preview`} />
             <div className="featured-veil">
-              <span className="feat-tag">Featured — {featured.number}</span>
-              <h3>{featured.title}</h3>
-              <p>{featured.description}</p>
+              <span className="feat-tag">Featured — {f.number}</span>
+              <h3>{f.title}</h3>
+              <p>{f.description}</p>
             </div>
           </article>
-        )}
+        ))}
 
         {/* CLOCK */}
         <section className="tile" aria-label="Local time">
